@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9e2d6"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#b33a3a" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<g stroke="#8a2828" stroke-width="3"><line x1="140" y1="40" x2="140" y2="90"/></g>
+    <g><path d="M100 95 h80 l-10 22 h-60Z" fill="#b33a3a"/><ellipse cx="140" cy="150" rx="42" ry="52" fill="#c84545"/>
+    <path d="M118 105 q22 20 44 0" stroke="#f4c96b" stroke-width="3" fill="none"/><text x="140" y="165" text-anchor="middle" font-size="34" fill="#f8d98a" font-family="serif">福</text>
+    <path d="M130 202 q10 18 20 0" stroke="#f4c96b" stroke-width="3" fill="none"/></g>
+    <g fill="#e8a93c"><circle cx="265" cy="90" r="5"/><circle cx="290" cy="120" r="4"/><circle cx="255" cy="140" r="4"/></g>
+    <text x="200" y="282" text-anchor="middle" font-size="20" fill="#8a2828" font-family="serif">春节·辞旧迎新</text>
+</svg>

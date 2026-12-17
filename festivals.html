@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="传统节日科普——走进春节、清明、端午、中秋、重阳，了解节日与节气的关系及家国情怀。">
+    <title>传统节日科普 | 节气中国</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<!-- ========== 统一导航栏 ========== -->
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a href="index.html" class="brand"><span class="seal">节</span>节气中国</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="solar-terms.html">二十四节气</a></li>
+            <li><a href="festivals.html" class="active">传统节日</a></li>
+            <li><a href="culture.html">节气与家国</a></li>
+            <li><a href="interactive.html">互动体验</a></li>
+            <li><a href="index.html#demo">项目演示</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+<!-- ========== 页面头部 ========== -->
+<section class="page-head">
+    <div class="container">
+        <h1>传统节日里的家国情怀</h1>
+        <p>节日是日历上最温暖的记号。春节迎新、元宵团圆、清明祭祖、端午怀古、七夕乞巧、中秋望月、重阳敬老——每一个节日都与节气紧密相连，承载着中国人对家与国的深情。</p>
+    </div>
+</section>
+
+<!-- ========== 节日时间轴（div + CSS） ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>一岁一节 · 节日时间轴</h2>
+            <span class="en">Festival Timeline</span>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="date">农历正月初一 · 立春前后</span>
+                <h3>春节</h3>
+                <p>辞旧迎新、阖家团圆，贴春联、放鞭炮、守岁拜年，是中国最隆重的传统节日。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="date">农历正月十五 · 元宵</span>
+                <h3>元宵节</h3>
+                <p>赏花灯、猜灯谜、吃元宵，月圆之夜闹元宵，为春节画上圆满句号。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="date">公历4月4—6日 · 清明节气</span>
+                <h3>清明节</h3>
+                <p>既是节气又是节日，扫墓祭祖、踏青插柳，在追思与春光之间感悟生命。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="date">农历五月初五 · 芒种前后</span>
+                <h3>端午节</h3>
+                <p>纪念屈原，赛龙舟、包粽子、挂艾草，弘扬爱国精神与驱邪避疫的古老智慧。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="date">农历七月初七 · 立秋前后</span>
+                <h3>七夕节</h3>
+                <p>牛郎织女的传说让七夕成为中国的情人节，乞巧祈福，祝愿有情人终成眷属。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="date">农历八月十五 · 秋分前后</span>
+                <h3>中秋节</h3>
+                <p>月满人团圆，赏月、吃月饼、祭月，寄托游子对故乡与亲人的思念。</p>
+            </div>
+            <div class="timeline-item">
+                <span class="date">农历九月初九 · 寒露前后</span>
+                <h3>重阳节</h3>
+                <p>登高望远、赏菊思亲，如今也是敬老节，倡导尊老敬老的社会风尚。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 节日卡片区（至少6个，含锚点） ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>七大传统节日</h2>
+            <span class="en">Seven Traditional Festivals</span>
+        </div>
+        <div class="card-grid">
+
+            <article class="card" id="spring">
+                <img class="card-img" src="images/festival-spring.JPG" alt="春节红灯笼插画">
+                <h3>春节 · 辞旧迎新</h3>
+                <p><strong>时间：</strong>农历正月初一</p>
+                <ul>
+                    <li>贴春联、放鞭炮</li>
+                    <li>守岁拜年、发红包</li>
+                    <li>阖家团圆吃年夜饭</li>
+                </ul>
+                <p><strong>食俗：</strong>饺子、年糕、元宵</p>
+                <blockquote>“爆竹声中一岁除，春风送暖入屠苏。”</blockquote>
+                <a href="festival-spring.html">了解详情 →</a>
+            </article>
+
+            <article class="card" id="qingming">
+                <img class="card-img" src="images/festival-qingming.JPG" alt="清明柳枝插画">
+                <h3>清明 · 踏青思源</h3>
+                <p><strong>时间：</strong>公历4月4—6日</p>
+                <ul>
+                    <li>扫墓祭祖、慎终追远</li>
+                    <li>踏青郊游、插柳戴柳</li>
+                    <li>放风筝、荡秋千</li>
+                </ul>
+                <p><strong>食俗：</strong>青团、子推馍</p>
+                <blockquote>“清明时节雨纷纷，路上行人欲断魂。”</blockquote>
+                <a href="festival-qingming.html">了解详情 →</a>
+            </article>
+
+            <article class="card" id="dragon">
+                <img class="card-img" src="images/IMG_1108.JPG" alt="端午龙舟插画">
+                <h3>端午 · 龙舟竞渡</h3>
+                <p><strong>时间：</strong>农历五月初五</p>
+                <ul>
+                    <li>赛龙舟、纪念屈原</li>
+                    <li>挂艾草、佩香囊</li>
+                    <li>系五彩绳、饮雄黄酒</li>
+                </ul>
+                <p><strong>食俗：</strong>粽子、咸鸭蛋</p>
+                <blockquote>“路漫漫其修远兮，吾将上下而求索。”</blockquote>
+                <a href="festival-dragon.html">了解详情 →</a>
+            </article>
+
+            <article class="card" id="midautumn">
+                <img class="card-img" src="images/festival-midautumn.JPG" alt="中秋圆月插画">
+                <h3>中秋 · 月满团圆</h3>
+                <p><strong>时间：</strong>农历八月十五</p>
+                <ul>
+                    <li>赏月、祭月</li>
+                    <li>阖家团圆</li>
+                    <li>观潮、燃灯</li>
+                </ul>
+                <p><strong>食俗：</strong>月饼、桂花酒</p>
+                <blockquote>“但愿人长久，千里共婵娟。”</blockquote>
+                <a href="festival-midautumn.html">了解详情 →</a>
+            </article>
+
+            <article class="card" id="double9">
+                <img class="card-img" src="images/festival-double9.PNG" alt="重阳菊花插画">
+                <h3>重阳 · 登高敬老</h3>
+                <p><strong>时间：</strong>农历九月初九</p>
+                <ul>
+                    <li>登高望远、赏菊</li>
+                    <li>佩茱萸、饮菊花酒</li>
+                    <li>敬老爱老、感恩长辈</li>
+                </ul>
+                <p><strong>食俗：</strong>重阳糕、菊花酒</p>
+                <blockquote>“独在异乡为异客，每逢佳节倍思亲。”</blockquote>
+                <a href="festival-double9.html">了解详情 →</a>
+            </article>
+
+            <article class="card" id="lantern">
+                <img class="card-img" src="images/festival-spring.JPG" alt="元宵花灯插画">
+                <h3>元宵 · 灯火团圆</h3>
+                <p><strong>时间：</strong>农历正月十五</p>
+                <ul>
+                    <li>赏花灯、猜灯谜</li>
+                    <li>舞龙舞狮、踩高跷</li>
+                    <li>阖家吃元宵</li>
+                </ul>
+                <p><strong>食俗：</strong>元宵、汤圆</p>
+                <blockquote>“众里寻他千百度，蓦然回首，那人却在，灯火阑珊处。”</blockquote>
+                <a href="festival-lantern.html">了解详情 →</a>
+            </article>
+
+            <article class="card" id="qixi">
+                <img class="card-img" src="images/festival-midautumn.JPG" alt="七夕星月插画">
+                <h3>七夕 · 乞巧祈福</h3>
+                <p><strong>时间：</strong>农历七月初七</p>
+                <ul>
+                    <li>乞巧、拜织女</li>
+                    <li>观银河、诉心愿</li>
+                    <li>表达爱意、互赠信物</li>
+                </ul>
+                <p><strong>食俗：</strong>巧果、巧饼</p>
+                <blockquote>“两情若是久长时，又岂在朝朝暮暮。”</blockquote>
+                <a href="festival-qixi.html">了解详情 →</a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ========== 图文左右排版（float 布局） ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>节日与节气：一脉相承</h2>
+            <span class="en">Festivals &amp; Solar Terms</span>
+        </div>
+        <div class="float-layout">
+            <img class="float-img" src="images/food-qingtuan.JPG" alt="青团插画，清明时令美食">
+            <h3>节令食俗，是节日最温暖的记忆</h3>
+            <p>中国传统节日大多与节气时令相伴相生。清明正值万物萌发，人们采艾草汁做青团，清香软糯中藏着春日的气息；端午临近芒种，天气渐热，粽子与艾草寄托着驱邪避疫、安康平安的祝愿；中秋正值秋分前后，月圆桂香，月饼象征着阖家团圆；冬至吃饺子、重阳蒸糕，无不是应时而食的智慧。</p>
+            <p>这些代代相传的节令美食，不只是味蕾的享受，更是文化的传承。当我们亲手包一次粽子、做一次青团，便与千年前的先人有了温柔的连接。</p>
+            <p><a href="solar-terms.html">去看看节气与食俗的完整对应 →</a></p>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 节日习俗对比表 ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>节日习俗对比表</h2>
+            <span class="en">Customs Comparison</span>
+        </div>
+        <div class="table-wrap">
+            <table class="data-table">
+                <caption>表 1　主要节日习俗与内涵对照</caption>
+                <thead>
+                    <tr><th>节日</th><th>主要习俗</th><th>节令食品</th><th>文化内涵</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>春节</td><td>贴春联、守岁、拜年</td><td>饺子、年糕</td><td>辞旧迎新、阖家团圆</td></tr>
+                    <tr><td>元宵</td><td>赏花灯、猜灯谜</td><td>元宵、汤圆</td><td>团团圆圆、喜庆热闹</td></tr>
+                    <tr><td>清明</td><td>扫墓、踏青、插柳</td><td>青团、子推馍</td><td>慎终追远、感恩思源</td></tr>
+                    <tr><td>端午</td><td>赛龙舟、挂艾草</td><td>粽子、咸鸭蛋</td><td>怀念屈原、爱国担当</td></tr>
+                    <tr><td>七夕</td><td>乞巧、拜织女</td><td>巧果、巧饼</td><td>追求美好爱情与巧艺</td></tr>
+                    <tr><td>中秋</td><td>赏月、祭月、团圆</td><td>月饼、桂花酒</td><td>月圆人圆、思念亲人</td></tr>
+                    <tr><td>重阳</td><td>登高、赏菊、敬老</td><td>重阳糕、菊花酒</td><td>敬老爱老、祈福长寿</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 节日习俗知多少问卷 ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>节日习俗知多少</h2>
+            <span class="en">Festival Quiz</span>
+        </div>
+        <form class="form-box" id="quizForm" novalidate>
+            <div class="form-group">
+                <label>1. 端午节是为了纪念哪位历史人物？</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="poet" value="屈原">屈原</label>
+                    <label><input type="radio" name="poet" value="李白">李白</label>
+                    <label><input type="radio" name="poet" value="杜甫">杜甫</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>2. 你会过哪些传统节日？（可多选）</label>
+                <div class="check-group">
+                    <label><input type="checkbox" name="fests" value="春节">春节</label>
+                    <label><input type="checkbox" name="fests" value="清明">清明</label>
+                    <label><input type="checkbox" name="fests" value="端午">端午</label>
+                    <label><input type="checkbox" name="fests" value="中秋">中秋</label>
+                    <label><input type="checkbox" name="fests" value="重阳">重阳</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="favFest">3. 你最喜欢的节日</label>
+                <select id="favFest" name="favFest">
+                    <option value="春节">春节</option><option value="元宵">元宵</option>
+                    <option value="清明">清明</option><option value="端午">端午</option>
+                    <option value="七夕">七夕</option><option value="中秋">中秋</option>
+                    <option value="重阳">重阳</option>
+                </select>
+            </div>
+            <button type="submit" class="submit-btn">提交问卷</button>
+            <p class="form-tip" id="quizTip" role="status"></p>
+        </form>
+    </div>
+</section>
+</main>
+
+<!-- ========== 统一页脚 ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>关于本站</h4>
+                <p>节气中国是一个弘扬中国传统文化的课程学习网站，以二十四节气与传统节日为主线，融合诗词、食俗与家国情怀。</p>
+            </div>
+            <div>
+                <h4>制作人员</h4>
+                <p>制作人：XXX<br>学号：XXXXXX<br>班级：XX 班</p>
+                <p>本站为课程考核作品，素材仅用于学习交流。</p>
+            </div>
+            <div>
+                <h4>联系方式</h4>
+                <ul>
+                    <li>邮箱：<a href="mailto:xxx@example.com">xxx@example.com</a></li>
+                    <li>电话：<a href="tel:13800000000">13800000000</a></li>
+                    <li><a href="festivals.html#top">返回顶部 ↑</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 节气中国·传统文化学习网站</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" title="返回顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

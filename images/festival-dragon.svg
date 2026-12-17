@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2f0f2"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#2f6a75" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<path d="M40 235 Q200 265 360 235 L345 265 Q200 288 55 265Z" fill="#b33a3a" opacity="0.85"/>
+    <path d="M120 235 q15 -45 40 -45 q-10 30 0 45Z" fill="#c9a227"/>
+    <g stroke="#f4c96b" stroke-width="2"><line x1="90" y1="238" x2="90" y2="265"/><line x1="160" y1="240" x2="160" y2="268"/><line x1="230" y1="240" x2="230" y2="268"/><line x1="300" y1="238" x2="300" y2="265"/></g>
+    <g fill="#e8f3f4"><circle cx="70" cy="200" r="9"/><circle cx="320" cy="180" r="12"/><circle cx="280" cy="210" r="7"/></g>
+    <g fill="#2f6a75"><path d="M185 175 q15 -25 30 0 q-15 12 -30 0Z"/><circle cx="200" cy="172" r="3" fill="#f4c96b"/></g>
+    <text x="200" y="120" text-anchor="middle" font-size="20" fill="#2f6a75" font-family="serif">端午·龙舟竞渡</text>
+</svg>

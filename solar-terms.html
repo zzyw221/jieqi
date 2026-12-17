@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="二十四节气科普——中国人的时间智慧，了解节气来源、非遗价值与节令习俗。">
+    <title>二十四节气科普 | 节气中国</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<!-- ========== 统一导航栏 ========== -->
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a href="index.html" class="brand"><span class="seal">节</span>节气中国</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="solar-terms.html" class="active">二十四节气</a></li>
+            <li><a href="festivals.html">传统节日</a></li>
+            <li><a href="culture.html">节气与家国</a></li>
+            <li><a href="interactive.html">互动体验</a></li>
+            <li><a href="index.html#demo">项目演示</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+<!-- ========== 页面头部 ========== -->
+<section class="page-head">
+    <div class="container">
+        <h1>二十四节气——中国人的时间智慧</h1>
+        <p>古人观天象、察物候、定农时，将太阳周年运动轨迹划分为二十四等份。2016 年，“二十四节气”被正式列入联合国教科文组织人类非物质文化遗产代表作名录，被誉为“中国的第五大发明”。</p>
+    </div>
+</section>
+
+<!-- ========== 节气总表 ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>二十四节气总表</h2>
+            <span class="en">The Complete Solar Terms</span>
+        </div>
+
+        <!-- ========== 二十四节气轮播图（4 屏覆盖四季 24 节气） ========== -->
+        <div class="carousel" id="solarCarousel" aria-label="二十四节气轮播图">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-slide">
+                    <img src="images/spring.JPG" alt="春季 · 东风解冻" loading="lazy">
+                    <div class="carousel-caption">
+                        <span class="carousel-season">春 · SPRING</span>
+                        <h3>春生 · 东风解冻</h3>
+                        <p>立春为岁首，万物复苏。春季六节气，藏着播种与希望的开始。</p>
+                        <div class="carousel-terms">
+                            <span>立春</span><span>雨水</span><span>惊蛰</span><span>春分</span><span>清明</span><span>谷雨</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/summer.JPG" alt="夏季 · 荷风送香" loading="lazy">
+                    <div class="carousel-caption">
+                        <span class="carousel-season">夏 · SUMMER</span>
+                        <h3>夏长 · 万物繁茂</h3>
+                        <p>夏至日长，暑气渐盛。夏季六节气，见证生长与丰收的酝酿。</p>
+                        <div class="carousel-terms">
+                            <span>立夏</span><span>小满</span><span>芒种</span><span>夏至</span><span>小暑</span><span>大暑</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/autumn.JPG" alt="秋季 · 丹枫迎秋" loading="lazy">
+                    <div class="carousel-caption">
+                        <span class="carousel-season">秋 · AUTUMN</span>
+                        <h3>秋收 · 金风玉露</h3>
+                        <p>秋分昼夜均分，五谷丰登。秋季六节气，写满收获与感恩。</p>
+                        <div class="carousel-terms">
+                            <span>立秋</span><span>处暑</span><span>白露</span><span>秋分</span><span>寒露</span><span>霜降</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/winter.JPG" alt="冬季 · 瑞雪迎冬" loading="lazy">
+                    <div class="carousel-caption">
+                        <span class="carousel-season">冬 · WINTER</span>
+                        <h3>冬藏 · 瑞雪兆丰</h3>
+                        <p>冬至一阳来复，万物闭藏。冬季六节气，孕育来年的生机。</p>
+                        <div class="carousel-terms">
+                            <span>立冬</span><span>小雪</span><span>大雪</span><span>冬至</span><span>小寒</span><span>大寒</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-dots" id="carouselDots" aria-label="轮播图进度指示">
+                <span class="carousel-dot active"></span>
+                <span class="carousel-dot"></span>
+                <span class="carousel-dot"></span>
+                <span class="carousel-dot"></span>
+            </div>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <caption>表 1　二十四节气一览（公历日期每年浮动约 1 天）</caption>
+                <thead>
+                    <tr><th>季节</th><th>节气名称</th><th>公历时间</th><th>三候（简写）</th><th>主要习俗</th><th>节令食俗</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td rowspan="6">春</td><td>立春</td><td>2月3—5日</td><td>东风解冻·蛰虫始振·鱼陟负冰</td><td>迎春、咬春</td><td>春饼、萝卜</td></tr>
+                    <tr><td>雨水</td><td>2月18—20日</td><td>獭祭鱼·鸿雁来·草木萌动</td><td>回娘屋、拉保保</td><td>罐罐肉、元宵</td></tr>
+                    <tr><td>惊蛰</td><td>3月5—7日</td><td>桃始华·仓庚鸣·鹰化为鸠</td><td>祭白虎、打小人</td><td>梨、炒虫</td></tr>
+                    <tr><td>春分</td><td>3月20—22日</td><td>玄鸟至·雷乃发声·始电</td><td>竖蛋、放风筝</td><td>春菜、汤圆</td></tr>
+                    <tr><td>清明</td><td>4月4—6日</td><td>桐始华·田鼠化鴽·虹始见</td><td>扫墓、踏青</td><td>青团、子推馍</td></tr>
+                    <tr><td>谷雨</td><td>4月19—21日</td><td>萍始生·鸣鸠拂其羽·戴胜降于桑</td><td>祭海、赏牡丹</td><td>谷雨茶、香椿</td></tr>
+                    <tr><td rowspan="6">夏</td><td>立夏</td><td>5月5—7日</td><td>蝼蝈鸣·蚯蚓出·王瓜生</td><td>称人、斗蛋</td><td>立夏饭、樱桃</td></tr>
+                    <tr><td>小满</td><td>5月20—22日</td><td>苦菜秀·靡草死·麦秋至</td><td>祭车神、蚕神诞</td><td>苦菜、麦穗</td></tr>
+                    <tr><td>芒种</td><td>6月5—7日</td><td>螳螂生·鵙始鸣·反舌无声</td><td>送花神、安苗</td><td>青梅、粽子</td></tr>
+                    <tr><td>夏至</td><td>6月21—22日</td><td>鹿角解·蜩始鸣·半夏生</td><td>祭地、消暑</td><td>夏至面、凉粉</td></tr>
+                    <tr><td>小暑</td><td>7月6—8日</td><td>温风至·蟋蟀居宇·鹰始鸷</td><td>晒书、食新</td><td>新米、黄鳝</td></tr>
+                    <tr><td>大暑</td><td>7月22—24日</td><td>腐草为萤·土润溽暑·大雨时行</td><td>送大暑船</td><td>仙草冻、荔枝</td></tr>
+                    <tr><td rowspan="6">秋</td><td>立秋</td><td>8月7—9日</td><td>凉风至·白露降·寒蝉鸣</td><td>贴秋膘、啃秋</td><td>西瓜、肉食</td></tr>
+                    <tr><td>处暑</td><td>8月22—24日</td><td>鹰乃祭鸟·天地始肃·禾乃登</td><td>开渔节、放河灯</td><td>鸭子、菱角</td></tr>
+                    <tr><td>白露</td><td>9月7—9日</td><td>鸿雁来·玄鸟归·群鸟养羞</td><td>收清露、祭禹王</td><td>白露茶、龙眼</td></tr>
+                    <tr><td>秋分</td><td>9月22—24日</td><td>雷始收声·蛰虫坯户·水始涸</td><td>庆丰收、祭月</td><td>秋菜、桂花糕</td></tr>
+                    <tr><td>寒露</td><td>10月8—9日</td><td>鸿雁来宾·雀入大水为蛤·菊有黄华</td><td>登高、赏菊</td><td>菊花酒、螃蟹</td></tr>
+                    <tr><td>霜降</td><td>10月23—24日</td><td>豺乃祭兽·草木黄落·蛰虫咸俯</td><td>赏红叶、打霜</td><td>柿子、牛肉</td></tr>
+                    <tr><td rowspan="6">冬</td><td>立冬</td><td>11月7—8日</td><td>水始冰·地始冻·雉入大水为蜃</td><td>补冬、贺冬</td><td>饺子、羊肉汤</td></tr>
+                    <tr><td>小雪</td><td>11月22—23日</td><td>虹藏不见·天气上升·闭塞成冬</td><td>腌菜、晒鱼干</td><td>糍粑、萝卜</td></tr>
+                    <tr><td>大雪</td><td>12月6—8日</td><td>鹖鴠不鸣·虎始交·荔挺出</td><td>观封河、腌肉</td><td>羊肉、红薯粥</td></tr>
+                    <tr><td>冬至</td><td>12月21—23日</td><td>蚯蚓结·麋角解·水泉动</td><td>祭祖、数九</td><td>饺子、汤圆</td></tr>
+                    <tr><td>小寒</td><td>1月5—7日</td><td>雁北乡·鹊始巢·雉始雊</td><td>探梅、写九</td><td>腊八粥、菜饭</td></tr>
+                    <tr><td>大寒</td><td>1月20—21日</td><td>鸡始乳·征鸟厉疾·水泽腹坚</td><td>除旧、尾牙祭</td><td>八宝饭、糯米饭</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 四季卡片 + 筛选交互 ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>四季节气卡片</h2>
+            <span class="en">Four Seasons · Filter Cards</span>
+        </div>
+        <div class="filter-bar" id="seasonFilter">
+            <button type="button" class="filter-btn active" data-season="all">全部</button>
+            <button type="button" class="filter-btn" data-season="spring">春</button>
+            <button type="button" class="filter-btn" data-season="summer">夏</button>
+            <button type="button" class="filter-btn" data-season="autumn">秋</button>
+            <button type="button" class="filter-btn" data-season="winter">冬</button>
+        </div>
+        <div class="photo-grid" id="seasonCards">
+            <div class="photo-card season-card" data-season="spring">
+                <img src="images/spring.JPG" alt="春日花开插画" loading="lazy">
+                <div class="cap">春季六节气</div>
+                <ul>
+                    <li>立春 · 雨水 · 惊蛰</li>
+                    <li>春分 · 清明 · 谷雨</li>
+                </ul>
+            </div>
+            <div class="photo-card season-card" data-season="summer">
+                <img src="images/summer.JPG" alt="夏日荷风插画" loading="lazy">
+                <div class="cap">夏季六节气</div>
+                <ul>
+                    <li>立夏 · 小满 · 芒种</li>
+                    <li>夏至 · 小暑 · 大暑</li>
+                </ul>
+            </div>
+            <div class="photo-card season-card" data-season="autumn">
+                <img src="images/autumn.JPG" alt="秋日丹枫插画" loading="lazy">
+                <div class="cap">秋季六节气</div>
+                <ul>
+                    <li>立秋 · 处暑 · 白露</li>
+                    <li>秋分 · 寒露 · 霜降</li>
+                </ul>
+            </div>
+            <div class="photo-card season-card" data-season="winter">
+                <img src="images/winter.JPG" alt="冬日瑞雪插画" loading="lazy">
+                <div class="cap">冬季六节气</div>
+                <ul>
+                    <li>立冬 · 小雪 · 大雪</li>
+                    <li>冬至 · 小寒 · 大寒</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 重点节气详情 ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>重点节气详情</h2>
+            <span class="en">Featured Solar Terms</span>
+        </div>
+
+        <article class="spotlight">
+            <img src="images/spring.JPG" alt="立春 · 春回大地" loading="lazy">
+            <div class="info">
+                <h3>立春 · 春之始</h3>
+                <span class="tag">时间：2月3—5日</span><span class="tag">三候：东风解冻</span>
+                <p>立春是二十四节气之首，标志着万物闭藏的冬季过去，风和日暖的春天来临。民间有迎春、咬春的习俗，人们吃春饼、生萝卜，迎接新春。</p>
+                <blockquote>“律回岁晚冰霜少，春到人间草木知。”——张栻《立春偶成》</blockquote>
+            </div>
+        </article>
+
+        <article class="spotlight">
+            <img src="images/festival-qingming.JPG" alt="清明 · 踏青思源" loading="lazy">
+            <div class="info">
+                <h3>清明 · 慎终追远</h3>
+                <span class="tag">时间：4月4—6日</span><span class="tag">食俗：青团</span>
+                <p>清明既是节气也是节日。这一天人们扫墓祭祖、踏青郊游，在追思先人中懂得感恩，在拥抱自然中感受生机，是家国情怀与自然节律的完美交融。</p>
+                <blockquote>“清明时节雨纷纷，路上行人欲断魂。”——杜牧《清明》</blockquote>
+            </div>
+        </article>
+
+        <article class="spotlight">
+            <img src="images/summer.JPG" alt="夏至 · 荷风送香" loading="lazy">
+            <div class="info">
+                <h3>夏至 · 日长之至</h3>
+                <span class="tag">时间：6月21—22日</span><span class="tag">食俗：夏至面</span>
+                <p>夏至这天太阳直射北回归线，是北半球白昼最长的一天。古人以夏至祭地祈福，民间有“冬至饺子夏至面”的说法，一碗凉面消暑又应景。</p>
+                <blockquote>“昼长夜短情无限，夏至人间万物丰。”——佚名</blockquote>
+            </div>
+        </article>
+
+        <article class="spotlight">
+            <img src="images/autumn.JPG" alt="秋分 · 丹枫迎秋" loading="lazy">
+            <div class="info">
+                <h3>秋分 · 昼夜均分</h3>
+                <span class="tag">时间：9月22—24日</span><span class="tag">习俗：庆丰收</span>
+                <p>秋分这天昼夜等长，此后白昼渐短。2018 年起，我国将每年秋分设为“中国农民丰收节”，庆祝五谷丰登，致敬辛勤劳作的农民。</p>
+                <blockquote>“金气秋分，风清露冷秋期半。”——谢逸《点绛唇》</blockquote>
+            </div>
+        </article>
+
+        <article class="spotlight">
+            <img src="images/winter.JPG" alt="冬至 · 瑞雪迎冬" loading="lazy">
+            <div class="info">
+                <h3>冬至 · 一阳来复</h3>
+                <span class="tag">时间：12月21—23日</span><span class="tag">食俗：饺子、汤圆</span>
+                <p>冬至是北半球白昼最短的一天，古人认为“冬至大如年”。北方吃饺子、南方吃汤圆，一家人围坐团圆，从最长的冬夜里期盼日渐温暖的春天。</p>
+                <blockquote>“天时人事日相催，冬至阳生春又来。”——杜甫《小至》</blockquote>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- ========== 节气与农事小知识（有序列表） ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>节气与农事小知识</h2>
+            <span class="en">Farmers' Wisdom</span>
+        </div>
+        <div style="max-width:820px;margin:0 auto;">
+            <ol class="article-list">
+                <li><strong>“清明前后，种瓜点豆”</strong>——清明时节气温回升、雨水增多，是春耕春种的好时机。</li>
+                <li><strong>“芒种忙，麦上场”</strong>——芒种是收割小麦、播种水稻最繁忙的时节，“忙种”谐音由此而来。</li>
+                <li><strong>“白露早，寒露迟，秋分种麦正当时”</strong>——农谚凝结着世代农民对节令与作物关系的精准把握。</li>
+                <li><strong>“瑞雪兆丰年”</strong>——冬季积雪能保温保湿、冻死害虫，为来年丰收打下基础。</li>
+                <li><strong>“冬至不端饺子碗，冻掉耳朵没人管”</strong>——这句俏皮民谣背后，是冬至吃饺子御寒的古老习俗。</li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 我的节气打卡表单 ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>我的节气打卡</h2>
+            <span class="en">My Solar Term Check-in</span>
+        </div>
+        <form class="form-box" id="checkinForm" novalidate>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="checkinTerm">选择节气</label>
+                    <select id="checkinTerm" name="term">
+                        <option value="立春">立春</option><option value="春分">春分</option>
+                        <option value="清明">清明</option><option value="夏至">夏至</option>
+                        <option value="秋分">秋分</option><option value="冬至">冬至</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="checkinDate">打卡日期 *</label>
+                    <input type="date" id="checkinDate" name="date">
+                </div>
+                <div class="form-group full">
+                    <label for="checkinFeel">今日感受 *</label>
+                    <textarea id="checkinFeel" name="feel" placeholder="记录你与这个节气的故事……"></textarea>
+                </div>
+            </div>
+            <button type="submit" class="submit-btn">完成打卡</button>
+            <p class="form-tip" id="checkinTip" role="status"></p>
+        </form>
+    </div>
+</section>
+
+<!-- ========== 音频区 ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="media-box">
+            <div class="media-text">
+                <h3>节气自然声</h3>
+                <p>听一听风声与鸟鸣交织的节气自然之声，让忙碌的心在自然韵律中静静沉淀。</p>
+            </div>
+            <audio controls preload="metadata" src="audio/节气自然声.mp3">您的浏览器不支持音频播放。</audio>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- ========== 统一页脚 ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>关于本站</h4>
+                <p>节气中国是一个弘扬中国传统文化的课程学习网站，以二十四节气与传统节日为主线，融合诗词、食俗与家国情怀。</p>
+            </div>
+            <div>
+                <h4>制作人员</h4>
+                <p>制作人：XXX<br>学号：XXXXXX<br>班级：XX 班</p>
+                <p>本站为课程考核作品，素材仅用于学习交流。</p>
+            </div>
+            <div>
+                <h4>联系方式</h4>
+                <ul>
+                    <li>邮箱：<a href="mailto:xxx@example.com">xxx@example.com</a></li>
+                    <li>电话：<a href="tel:13800000000">13800000000</a></li>
+                    <li><a href="solar-terms.html#top">返回顶部 ↑</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 节气中国·传统文化学习网站</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" title="返回顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efdf"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#b8862b" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<ellipse cx="200" cy="220" rx="120" ry="18" fill="#e6d3a4" opacity="0.5"/>
+    <rect x="110" y="150" width="180" height="55" rx="6" fill="#e7bd6a"/><rect x="110" y="150" width="180" height="18" rx="6" fill="#f2d493"/>
+    <path d="M110 180 h180" stroke="#c9973c" stroke-width="2"/><path d="M150 150 v55 M200 150 v55 M250 150 v55" stroke="#c9973c" stroke-width="2"/>
+    <g fill="#b33a3a"><circle cx="200" cy="142" r="9"/><circle cx="200" cy="142" r="3" fill="#f4c96b"/></g>
+    <text x="200" y="285" text-anchor="middle" font-size="20" fill="#8a5a1e" font-family="serif">重阳·重阳糕</text>
+</svg>

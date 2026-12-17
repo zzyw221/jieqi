@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f3e6"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#8fbf87" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<g stroke="#5a8f57" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M200 250 Q195 170 205 95"/><path d="M203 150 Q160 130 150 90"/><path d="M204 185 Q250 165 260 125"/>
+    <path d="M203 120 Q175 105 168 75"/><path d="M205 210 Q245 195 252 165"/></g>
+    <g fill="#d96a7a"><circle cx="150" cy="88" r="16"/><circle cx="262" cy="122" r="15"/><circle cx="166" cy="72" r="13"/><circle cx="254" cy="163" r="12"/></g>
+    <g fill="#f4c9d2"><circle cx="150" cy="88" r="7"/><circle cx="262" cy="122" r="6"/><circle cx="166" cy="72" r="6"/></g>
+    <path d="M250 260 Q330 235 350 180 Q300 195 250 260Z" fill="#7fae72" opacity="0.7"/>
+    <text x="200" y="290" text-anchor="middle" font-size="20" fill="#3d6b3a" font-family="serif">春·花开</text>
+</svg>

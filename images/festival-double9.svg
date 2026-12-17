@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efdf"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#b8862b" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<g stroke="#8a6a2a" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M200 240 Q195 175 200 120"/><path d="M200 190 Q160 165 145 130"/><path d="M200 205 Q245 180 260 145"/></g>
+    <g fill="#d9a93c"><circle cx="200" cy="112" r="18"/><circle cx="145" cy="125" r="14"/><circle cx="262" cy="140" r="15"/></g>
+    <g fill="#e8c25a"><circle cx="200" cy="112" r="8"/><circle cx="145" cy="125" r="6"/><circle cx="262" cy="140" r="7"/></g>
+    <g stroke="#7fae72" stroke-width="4" fill="none"><path d="M120 255 q80 -25 160 0"/></g>
+    <text x="200" y="285" text-anchor="middle" font-size="20" fill="#8a6a2a" font-family="serif">重阳·登高敬老</text>
+</svg>

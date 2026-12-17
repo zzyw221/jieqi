@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f0e4"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#5a8f57" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<g stroke="#4f7d4c" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M120 250 Q135 160 200 90"/><path d="M135 200 Q95 165 80 120"/><path d="M160 150 Q210 125 230 85"/></g>
+    <g fill="#7fae72"><ellipse cx="80" cy="115" rx="20" ry="8" transform="rotate(-40 80 115)"/><ellipse cx="232" cy="80" rx="20" ry="8" transform="rotate(-35 232 80)"/><ellipse cx="200" cy="86" rx="18" ry="7" transform="rotate(-55 200 86)"/></g>
+    <g fill="#f4d7e0"><circle cx="105" cy="145" r="5"/><circle cx="180" cy="110" r="5"/><circle cx="250" cy="170" r="4"/></g>
+    <path d="M250 250 q-15 -30 0 -55 q15 25 0 55" fill="#9ec49a" opacity="0.8"/>
+    <text x="200" y="282" text-anchor="middle" font-size="20" fill="#3d6b3a" font-family="serif">清明·踏青思源</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7ecd9"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#d6a24f" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<g stroke="#a9702c" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M205 270 Q200 190 210 110"/><path d="M205 180 Q155 155 140 115"/></g>
+    <g fill="#d98a3c"><path d="M150 100 q-30 -20 -10 -45 q30 5 25 40Z"/><path d="M240 130 q35 -15 25 -45 q-35 5 -30 40Z"/><path d="M205 90 q-25 -25 0 -50 q28 20 5 48Z"/></g>
+    <g fill="#b5562b"><ellipse cx="130" cy="150" rx="18" ry="10" transform="rotate(-25 130 150)"/><ellipse cx="262" cy="175" rx="18" ry="10" transform="rotate(25 262 175)"/></g>
+    <circle cx="90" cy="220" r="7" fill="#c9752f"/><circle cx="315" cy="210" r="6" fill="#c9752f"/>
+    <text x="200" y="290" text-anchor="middle" font-size="20" fill="#8a5220" font-family="serif">秋·丹枫</text>
+</svg>

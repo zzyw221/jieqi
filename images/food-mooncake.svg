@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7efdd"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#c9a227" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<ellipse cx="200" cy="215" rx="110" ry="18" fill="#e0cf9c" opacity="0.5"/>
+    <circle cx="200" cy="160" r="72" fill="#d9a94e"/><circle cx="200" cy="160" r="62" fill="#e7bd6a" stroke="#b8862b" stroke-width="3"/>
+    <circle cx="200" cy="160" r="44" fill="none" stroke="#b8862b" stroke-width="2"/>
+    <text x="200" y="175" text-anchor="middle" font-size="40" fill="#8a5a1e" font-family="serif">月</text>
+    <g fill="#c9973c"><circle cx="200" cy="105" r="5"/><circle cx="255" cy="160" r="5"/><circle cx="200" cy="215" r="5"/><circle cx="145" cy="160" r="5"/></g>
+    <text x="200" y="285" text-anchor="middle" font-size="20" fill="#8a5a1e" font-family="serif">中秋·月饼</text>
+</svg>

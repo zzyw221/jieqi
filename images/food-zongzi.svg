@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f1e6"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(20,20) scale(0.9)" fill="none" stroke="#4f7d4c" stroke-width="2.5" opacity="0.25" stroke-linecap="round">
+    <path d="M0 20 Q10 4 26 10 Q34 -2 50 6 Q64 2 70 16 Q84 16 84 30"/>
+    <path d="M10 30 Q20 18 34 24 Q44 14 58 20"/>
+  </g>
+<ellipse cx="200" cy="220" rx="120" ry="18" fill="#b8cdae" opacity="0.4"/>
+    <g><path d="M140 110 L200 205 L260 110 Q200 130 140 110Z" fill="#6f9f66"/>
+    <path d="M155 112 L200 190 L245 112 Q200 126 155 112Z" fill="#8fbd82" opacity="0.8"/>
+    <path d="M200 108 L200 200" stroke="#e8f0d8" stroke-width="2" opacity="0.6"/>
+    <path d="M160 115 q40 15 80 0" stroke="#4f7d4c" stroke-width="2" fill="none"/></g>
+    <g stroke="#b33a3a" stroke-width="3"><line x1="200" y1="95" x2="200" y2="125"/><line x1="180" y1="100" x2="220" y2="100"/></g>
+    <text x="200" y="280" text-anchor="middle" font-size="20" fill="#3d6b3a" font-family="serif">端午·粽子</text>
+</svg>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="节气互动体验馆——今日节气智能查询、节气知识闯关、食俗翻牌配对、抽取节气签，在游戏中读懂二十四节气。">
+    <title>节气互动体验馆 | 节气中国</title>
+    <link rel="stylesheet" href="css/style.css?v=match-photo">
+</head>
+<body id="top">
+
+<!-- ========== 统一导航栏 ========== -->
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a href="index.html" class="brand"><span class="seal">节</span>节气中国</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单">☰</button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="solar-terms.html">二十四节气</a></li>
+            <li><a href="festivals.html">传统节日</a></li>
+            <li><a href="culture.html">节气与家国</a></li>
+            <li><a href="interactive.html" class="active">互动体验</a></li>
+            <li><a href="index.html#demo">项目演示</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+<!-- ========== 页面头部 ========== -->
+<section class="page-head interactive-head">
+    <div class="container">
+        <h1>节气互动体验馆</h1>
+        <p>让节气从书本走到指尖——查今日节气、闯知识关卡、玩食俗配对、抽一张专属节气签，在互动中读懂中国人的时间智慧。（本站自主创新模块）</p>
+    </div>
+</section>
+
+<!-- ========== 模块一：今日节气智能查询 ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>今日节气 · 智能查询</h2>
+            <span class="en">Today's Solar Term</span>
+        </div>
+        <p style="text-align:center;max-width:760px;margin:0 auto 26px;color:#666;">
+            页面会根据你打开它时的系统日期，自动判断此刻正处在哪个节气，并倒计时距离下一个节气还有多少天。
+        </p>
+        <div class="today-card" id="todayCard">
+            <div class="today-left">
+                <span class="today-badge">当前节气</span>
+                <h3 id="todayName">正在计算…</h3>
+                <p class="today-date" id="todayDate">—</p>
+                <div class="today-countdown">
+                    <span>距离下一个节气</span>
+                    <strong id="todayNextName">—</strong>
+                    <em><b id="todayDays">—</b> 天</em>
+                </div>
+                <button type="button" class="btn btn-primary today-refresh" id="todayRefresh">重新检测今日日期 ↻</button>
+            </div>
+            <div class="today-right">
+                <dl class="today-meta">
+                    <dt>物候三候</dt><dd id="todayHou">—</dd>
+                    <dt>传统习俗</dt><dd id="todayCustom">—</dd>
+                    <dt>节令食俗</dt><dd id="todayFood">—</dd>
+                </dl>
+                <blockquote id="todayPoem">“候鸟有声，草木知时。”</blockquote>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 模块二：节气知识闯关 ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>节气知识闯关</h2>
+            <span class="en">Knowledge Challenge</span>
+        </div>
+        <p style="text-align:center;max-width:760px;margin:0 auto 26px;color:#666;">
+            题库随机抽取 5 道题，答完即时公布成绩与解析。历史最高分会保存在你的浏览器中。
+        </p>
+        <div class="quiz-box" id="quizBox">
+            <div class="quiz-welcome" id="quizWelcome">
+                <h3>准备好了吗？</h3>
+                <p>5 道题，检验你对节气与传统节日的了解。</p>
+                <p class="quiz-best">历史最高分：<strong id="quizBest">0</strong> / 100</p>
+                <button type="button" class="submit-btn" id="quizStart">开始闯关</button>
+            </div>
+
+            <div class="quiz-run" id="quizRun" hidden>
+                <div class="quiz-progress">
+                    <span id="quizStep">第 1 / 5 题</span>
+                    <div class="quiz-bar"><i id="quizBar"></i></div>
+                </div>
+                <h3 class="quiz-question" id="quizQuestion">题目</h3>
+                <div class="quiz-options" id="quizOptions"></div>
+                <div class="quiz-feedback" id="quizFeedback" role="status"></div>
+                <button type="button" class="submit-btn" id="quizNext" hidden>下一题 →</button>
+            </div>
+
+            <div class="quiz-result" id="quizResult" hidden>
+                <h3 id="quizScoreTitle">闯关完成</h3>
+                <p class="quiz-score" id="quizScore">0 分</p>
+                <p id="quizComment"></p>
+                <button type="button" class="submit-btn" id="quizAgain">再闯一次</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 模块三：食俗翻牌配对 ========== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>节气食俗 · 翻牌配对</h2>
+            <span class="en">Memory Match</span>
+        </div>
+        <p style="text-align:center;max-width:760px;margin:0 auto 20px;color:#666;">
+            翻开卡片看照片，把「节气风景」和它对应的「节令美食」配成一对。翻开顺序自由，考验你的记忆与节气常识。
+        </p>
+        <div class="match-toolbar">
+            <span>步数：<strong id="matchMoves">0</strong></span>
+            <span>用时：<strong id="matchTime">0</strong> 秒</span>
+            <span>最佳：<strong id="matchBest">--</strong></span>
+            <button type="button" class="filter-btn" id="matchReset">重新开始</button>
+        </div>
+        <div class="match-grid" id="matchGrid" aria-label="翻牌配对游戏区"></div>
+        <p class="match-tip" id="matchTip" role="status">点击任意两张卡片开始配对。</p>
+    </div>
+</section>
+
+<!-- ========== 模块四：抽取节气签 ========== -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <h2>抽取你的专属节气签</h2>
+            <span class="en">Draw a Solar Term Fortune</span>
+        </div>
+        <div class="fortune-box">
+            <div class="fortune-tube" id="fortuneTube" aria-hidden="true">
+                <span class="fortune-stick">节</span>
+                <span class="fortune-stick">气</span>
+                <span class="fortune-stick">签</span>
+            </div>
+            <div class="fortune-result">
+                <p class="fortune-hint">心生所念，必有回应。轻点抽取，看看哪个节气在守护你。</p>
+                <button type="button" class="btn btn-primary" id="fortuneDraw">抽取节气签</button>
+                <div class="fortune-card" id="fortuneCard" hidden>
+                    <span class="fortune-term" id="fortuneTerm">立春</span>
+                    <p class="fortune-word" id="fortuneWord">愿你如立春，万物更新。</p>
+                    <small id="fortuneSub">—— 节气中国 · 专属祝福</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- ========== 统一页脚 ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>关于本站</h4>
+                <p>节气中国是一个弘扬中国传统文化的课程学习网站，以二十四节气与传统节日为主线，融合诗词、食俗与家国情怀。</p>
+            </div>
+            <div>
+                <h4>制作人员</h4>
+                <p>制作人：杨正文<br>学号：XXXXXX<br>班级：XX 班</p>
+                <p>本站为课程考核作品，素材仅用于学习交流。</p>
+            </div>
+            <div>
+                <h4>联系方式</h4>
+                <ul>
+                    <li>邮箱：<a href="mailto:xxx@example.com">xxx@example.com</a></li>
+                    <li>电话：<a href="tel:13800000000">13800000000</a></li>
+                    <li><a href="interactive.html#top">返回顶部 ↑</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 节气中国·传统文化学习网站　版权所有　|　本站为 Web 前端期末考核作品</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" title="返回顶部">↑</button>
+<script src="js/main.js?v=match-photo"></script>
+</body>
+</html>
